@@ -7775,12 +7775,6 @@ Only the `default' face is not themed at all.")
  '(flycheck-fringe-info ((t :foreground "ForestGreen")) t)
  '(flycheck-fringe-error ((t :foreground "Red")) t))
 
-;;;###autoload
-(when load-file-name
-  (require 'custom)
-  (add-to-list 'custom-theme-load-path
-               (file-name-directory load-file-name)))
-
 (provide-theme 'unspecified)
 
 ;;; unspecified-theme.el ends here
